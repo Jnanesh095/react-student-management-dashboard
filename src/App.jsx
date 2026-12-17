@@ -12,17 +12,8 @@ import initialStudents from "./data/students";
 
 function App(){
     const [students,setStudents]=useState(()=>{
-        try{
-            const data=localStorage.getItem("students");
-            if(!data){
-                return initialStudents;
-            }
-
-            const parsed=JSON.parse(data);
-            return Array.isArray(parsed)?parsed:initialStudents;
-        }catch{
-            return initialStudents;
-        }
+        const data=localStorage.getItem("students");
+        return data?JSON.parse(data):initialStudents;
     });
 
     useEffect(()=>{
