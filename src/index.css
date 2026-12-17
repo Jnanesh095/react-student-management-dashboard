@@ -1,0 +1,116 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+nav{
+    background:navy;
+    color:white;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:skyblue;
+}
+
+.dashboard,
+.students-page,
+.home,
+.about,
+.not-found{
+    padding:20px;
+}
+
+.summary-container,
+.student-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.summary-card,
+.student-card{
+    background:white;
+    border:1px solid gray;
+    padding:20px;
+    border-radius:5px;
+    width:250px;
+    max-width:100%;
+    box-sizing:border-box;
+}
+
+.summary-card{
+    text-align:center;
+}
+
+.summary-card h1{
+    color:blue;
+}
+
+input,
+select{
+    padding:10px;
+    border:1px solid gray;
+    border-radius:5px;
+    margin-bottom:10px;
+    max-width:100%;
+    box-sizing:border-box;
+}
+
+button,
+.student-card a,
+.student-details a,
+.home a{
+    background:blue;
+    color:white;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    text-decoration:none;
+    cursor:pointer;
+    display:inline-block;
+}
+
+.add-student,
+.student-details{
+    max-width:400px;
+    margin:20px auto;
+    padding:20px;
+    background:white;
+}
+
+.student-form{
+    display:flex;
+    flex-direction:column;
+}
+
+.home{
+    text-align:center;
+}
+
+.home a{
+    margin:10px;
+}
+
+@media(max-width:600px){
+    nav,
+    .summary-container,
+    .student-container{
+        flex-direction:column;
+    }
+
+    .summary-card,
+    .student-card{
+        width:100%;
+    }
+}
